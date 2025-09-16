@@ -33,7 +33,7 @@ class _Task2addtodoState extends State<Task2addtodo> {
                 TextFormField(
                   controller: title,
                   validator: (value) =>
-                  value!.isEmpty ? 'Please Enter Title!' : null,
+                  value!.isEmpty ? 'Please Enter Titles!' : null,
                   decoration: InputDecoration(
                     labelText: 'Title',
                     border: OutlineInputBorder(),
